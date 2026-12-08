@@ -12,6 +12,7 @@ export function CockpitView({ className = '', inert: isInert = false }) {
         <CockpitHero />
         <ContentDeck />
       </div>
+      <p className="site-vibes">made with vibes</p>
     </div>
   );
 }
