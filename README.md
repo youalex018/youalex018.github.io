@@ -1,3 +1,3 @@
-# youalex018.github.io
+# personal portfolio website
 
-Alex You's personal portfolio website
+alex-you.me
